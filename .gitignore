@@ -1,0 +1,53 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# IDE and editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Temporary and backup files
+*.backup
+*.before_forecast_fix
+*.bak
+tmp/
+temp/
+
+# Model artifacts
+*.pkl
+*.joblib
+models/
+
+# Generated outputs
+# Keep the outputs folder and its useful CSV files
+# Ignore only temporary files if needed
+
+# Node dependencies (if frontend is added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Additional virtual environments
+.venv-*/
+
+# All local backup versions
+*.before_*
